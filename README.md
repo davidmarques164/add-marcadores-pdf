@@ -1,5 +1,5 @@
 [README (1).md](https://github.com/user-attachments/files/30173152/README.1.md)
-# Marcadores de PDF
+# Marcador de PDF
 
 Aplicativo desktop (Tkinter) para adicionar marcadores (bookmarks) a qualquer
 PDF, com posicionamento exato do marcador no texto — não apenas no topo da
