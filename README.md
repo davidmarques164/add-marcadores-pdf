@@ -1,5 +1,4 @@
-[README (1).md](https://github.com/user-attachments/files/30173152/README.1.md)
-# Marcador de PDF
+# Marcadores de PDF
 
 Aplicativo desktop (Tkinter) para adicionar marcadores (bookmarks) a qualquer
 PDF, com posicionamento exato do marcador no texto — não apenas no topo da
@@ -40,10 +39,27 @@ página.
    sudo apt install python3-tk
    ```
 
+## Estrutura do projeto
+
+```
+marcadores_pdf/
+├── main.py                  # ponto de entrada — só dá início ao app
+├── core/
+│   └── bookmarks.py          # lógica de PDF, sem depender de interface
+├── ui/
+│   ├── entry_dialog.py       # janela de adicionar/editar marcador
+│   ├── preview_panel.py      # painel de pré-visualização e seleção de texto
+│   └── app.py                 # janela principal
+├── requirements.txt
+└── README.md
+```
+
 ## Como usar
 
+Rode a partir da pasta `marcadores_pdf/` (a que contém o `main.py`):
+
 ```bash
-python3 marcadores_pdf_app.py
+python3 main.py
 ```
 
 1. Clique em **"Escolher..."** para selecionar o PDF de entrada.
